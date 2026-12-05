@@ -8,6 +8,7 @@ import Marquee from './components/Marquee'
 import Stats from './components/Stats'
 import Work from './components/Work'
 import Experience from './components/Experience'
+import Certifications from './components/Certifications'
 import Stack from './components/Stack'
 import Contact from './components/Contact'
 import Footer from './components/Footer'
@@ -29,6 +30,7 @@ export default function App() {
       <Stats />
       <Work />
       <Experience />
+      <Certifications />
       <Stack />
       <div id="contact"><Contact /></div>
       <Footer />

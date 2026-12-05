@@ -1,5 +1,3 @@
-import { label } from "framer-motion/client";
-
 export const LINKS = {
   github: 'https://github.com/ARTiwary',
   linkedin: 'https://www.linkedin.com/in/ayush-raj-tiwary-3b4392227',
@@ -71,21 +69,22 @@ export const experience = [
   {
     role: 'Backend, AI & SaaS Innovation Intern',
     org: 'Axentra OS',
-    dates: 'Aug 2026 – Nov 2026',
+    dates: 'Aug 2026 – Present',
     logo: '/logos/axentra.png',
     points: [
       'Built backend features for Axentra OS, a multi-tenant platform that brings customers back at the right time: merchant-configurable review and reorder reminders (timing, repeat interval, caps) and a Google Business Profile integration (per-merchant OAuth, live review reading, reply management, encrypted tokens).',
       'Secured the platform with JWT auth, tenant isolation, rate limiting and audit logging, shipped with Alembic migrations, Docker and PostgreSQL and a 190-test pytest suite, then demoed it live to the engineering team.',
-      
     ],
-    docs:[
-      { label: 'Internship certificate', href: '/certificates/axentra-internship-certificate.pdf' },
-    ],
+    docs: [
+  {
+    label: 'Internship Certificate', href: '/certificates/axentra-internship-certificate.pdf'
+  }
+]
   },
   {
     role: 'Machine Learning Engineering Intern',
     org: 'FlyRank.ai',
-    dates: 'Jul 2026 – Sep 2026',
+    dates: 'Jul – Sep 2026',
     logo: '/logos/flyrank.png',
     points: [
       '36 practical assignments, 190+ verified hours: embeddings, clustering, intent modeling.',
@@ -104,4 +103,22 @@ export const stack = [
   ['Backend', ['FastAPI', 'Node.js', 'Express', 'PostgreSQL', 'REST APIs', 'Pydantic', 'Docker']],
   ['Frontend', ['React', 'Next.js', 'Tailwind CSS', 'GSAP', 'Accessibility (WCAG)']],
   ['Foundations', ['Java', 'C++', 'Data structures & algorithms', 'OOP', 'System design', 'Git', 'Linux']],
+];
+
+// Certifications, curated for AI/ML and agent work. Each `image` is the real badge/certificate shown in the viewer.
+export const certs = [
+  { id: 'api', title: 'Building with the Claude API', issuer: 'Anthropic', program: 'Claude Academy', date: 'Sep 2026', image: '/certs/api.webp', alt: 'Claude Academy course completion badge: Building with the Claude API',
+    href: 'https://academy.claude.com/verify/c3ce365d1347b16a32e88226dd829a1d', where: 'Claude Academy' },
+  { id: 'mcp', title: 'Model Context Protocol: Advanced Topics', issuer: 'Anthropic', program: 'Claude Academy', date: 'Sep 2026', image: '/certs/mcp.webp', alt: 'Claude Academy course completion badge: Model Context Protocol, Advanced topics',
+    href: 'https://academy.claude.com/verify/59852f20d15b766c0e2dab716409f98b', where: 'Claude Academy' },
+  { id: 'sub', title: 'Introduction to Subagents', issuer: 'Anthropic', program: 'Claude Academy', date: 'Sep 2026', image: '/certs/sub.webp', alt: 'Claude Academy course completion badge: Introduction to subagents',
+    href: 'https://academy.claude.com/verify/8a7f6eecab2c217e9839aefb4e8e63fa', where: 'Claude Academy' },
+  { id: 'code', title: 'Claude Code in Action', issuer: 'Anthropic', program: 'Claude Academy', date: 'Aug 2026', image: '/certs/code.webp', alt: 'Claude Academy course completion badge: Claude Code in action',
+    href: 'https://academy.claude.com/verify/8107b49160ae399bffd968066bd270e1', where: 'Claude Academy' },
+  { id: 'gcp', title: 'Claude on Google Cloud', issuer: 'Anthropic', program: 'Claude Academy', date: 'Sep 2026', image: '/certs/gcp.webp', alt: 'Claude Academy course completion badge: Claude on Google Cloud',
+    href: 'https://academy.claude.com/verify/28f3fa261b71869533aa17c47659d432', where: 'Claude Academy' },
+  { id: 'fluency', title: 'AI Fluency: Framework & Foundations', issuer: 'Anthropic', program: 'Claude Academy', date: 'Jul 2026', image: '/certs/fluency.webp', alt: 'Claude Academy course completion badge: AI Fluency, Framework and foundations',
+    href: 'https://academy.claude.com/verify/ba188231b3bbfee233f5353e2e8c72a5', where: 'Claude Academy' },
+  { id: 'qc', title: 'AI Upskilling Certificate: Technical Foundations', issuer: 'Qualcomm', program: 'Qualcomm Academy', date: 'Oct 2026', image: '/certs/qc.webp', round: true, alt: 'Qualcomm Academy AI Upskilling Certificate: Technical Foundations badge',
+    href: 'https://www.credly.com/badges/b0c5614c-e24e-4201-bb06-23a16681168d/linked_in_profile', where: 'Credly' },
 ];

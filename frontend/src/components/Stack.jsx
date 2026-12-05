@@ -7,7 +7,7 @@ export default function Stack() {
   return (
     <section id="tech-stack" className="mx-auto max-w-6xl px-6 py-24 border-t border-line">
       <Reveal>
-        <p className="font-mono text-xs uppercase tracking-widest text-muted">03 · Stack</p>
+        <p className="font-mono text-xs uppercase tracking-widest text-muted">04 · Stack</p>
         <h2 className="mt-3 font-display text-5xl md:text-6xl">What I work with.</h2>
       </Reveal>
       <Reveal className="mt-12 grid gap-8 md:grid-cols-3">

@@ -68,8 +68,6 @@ const QUICK = [
   { q: 'Tell me about your background', icon: 'cap' },
 ];
 const GREETING = "Hi! I'm Ayu, Ayush's AI twin. Ask me anything about his work.";
-const seen = () => { try { return localStorage.getItem('ayu-seen') === '1'; } catch { return false; } };
-const markSeen = () => { try { localStorage.setItem('ayu-seen', '1'); } catch { /* private mode */ } };
 const HINTS = ["Hi, I'm Ayu", 'Ask me about Ayush', 'Is he open to work?', 'Try Hindi, Tamil or German'];
 
 const ICON = {
@@ -88,8 +86,8 @@ export default function AIAgent() {
   const [hint, setHint] = useState(0);
   const [asleep, setAsleep] = useState(false);
   const endRef = useRef(null), inputRef = useRef(null);
-  // first visit: wait -> drop & bounce -> settle -> type a greeting -> normal hints
-  const [intro, setIntro] = useState(() => (seen() ? 'done' : 'wait'));
+  // every page load: wait -> drop & bounce -> settle -> type a greeting -> normal hints
+  const [intro, setIntro] = useState('wait');
   const [hello, setHello] = useState('');
   const reduced = typeof matchMedia !== 'undefined' && matchMedia('(prefers-reduced-motion: reduce)').matches;
   useEffect(() => {
@@ -103,13 +101,13 @@ export default function AIAgent() {
       let i = 0;
       const id = setInterval(() => {
         i++; setHello(GREETING.slice(0, i));
-        if (i >= GREETING.length) { clearInterval(id); at(() => { setIntro('done'); markSeen(); }, 5200); }
+        if (i >= GREETING.length) { clearInterval(id); at(() => setIntro('done'), 5200); }
       }, 38);
       timers.push(id);
     }
     return () => timers.forEach((t) => { clearTimeout(t); clearInterval(t); });
   }, [intro, reduced]);
-  useEffect(() => { if (open && intro !== 'done') { setIntro('done'); markSeen(); } }, [open, intro]);
+  useEffect(() => { if (open && intro !== 'done') setIntro('done') }, [open, intro]);
 
   const typing = messages.some((m) => m.sender === 'bot' && !m.typed);
   const mood = loading ? 'think' : typing ? 'speak' : 'idle';
